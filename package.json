@@ -13,6 +13,11 @@
     "typecheck": "tsc --noEmit",
     "screenshots": "node scripts/screenshots.mjs"
   },
+  "overrides": {
+    "next": {
+      "postcss": "^8.5.23"
+    }
+  },
   "dependencies": {
     "clipper-lib": "^6.4.2",
     "dxf-parser": "^1.1.2",
